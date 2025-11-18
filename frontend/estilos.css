@@ -1,0 +1,390 @@
+/* =====================================================
+   🌈 ESTILOS GLOBALES — BASE
+===================================================== */
+:root {
+  --rosa: #f9c8d0;
+  --azul: #a6d8ff;
+  --azul-suave: #c8e7ff;
+  --blanco: #ffffff;
+  --gris: #f5f7fa;
+  --texto: #333333;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--gris);
+  color: var(--texto);
+  margin: 0;
+  padding: 0;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* 🎀 Figuras decorativas de fondo */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+}
+body::before {
+  background: var(--rosa);
+  top: -80px;
+  left: -100px;
+}
+body::after {
+  background: var(--azul);
+  bottom: -100px;
+  right: -80px;
+}
+
+/* =====================================================
+   🧭 HEADER Y ESTRUCTURA GENERAL
+===================================================== */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: white;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: var(--shadow);
+}
+
+main {
+  background: var(--blanco);
+  margin: 2rem auto;
+  max-width: 900px;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+h1, h2 {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* =====================================================
+   ✨ FORMULARIOS Y BOTONES
+===================================================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+input, select {
+  padding: 0.8rem;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: var(--azul);
+  outline: none;
+  box-shadow: 0 0 10px rgba(166, 216, 255, 0.5);
+}
+
+button {
+  background: var(--rosa);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+button:hover {
+  background: #ffb3c1;
+  transform: translateY(-2px);
+}
+
+/* =====================================================
+   📊 TABLAS
+===================================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+}
+
+th {
+  background: var(--azul-suave);
+  color: #333;
+}
+
+tr:nth-child(even) {
+  background: #f9fbfd;
+}
+
+tr:hover {
+  background: #f0f7ff;
+}
+
+/* =====================================================
+   🧍 CLIENTES PAGE
+===================================================== */
+.page-clientes header {
+  background: linear-gradient(135deg, var(--azul), var(--rosa));
+}
+
+/* =====================================================
+   🛠️ SERVICIOS PAGE
+===================================================== */
+.page-servicios header {
+  background: linear-gradient(135deg, #b2e0f9, #ffd1e6);
+}
+
+.page-servicios button {
+  background: #a6d8ff;
+}
+.page-servicios button:hover {
+  background: #8fcdfc;
+}
+
+/* =====================================================
+   📅 CITAS PAGE
+===================================================== */
+.page-citas header {
+  background: linear-gradient(135deg, #ffc8dd, #bde0fe);
+}
+.page-citas button {
+  background: #bde0fe;
+  color: #333;
+}
+.page-citas button:hover {
+  background: #a2d2ff;
+}
+
+/* =====================================================
+   👤 LOGIN PAGE
+===================================================== */
+.page-login body {
+  background: linear-gradient(135deg, #f9c8d0, #a6d8ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.page-login main {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.page-login input {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.page-login button {
+  background: #f9a8c0;
+}
+
+/* =====================================================
+   🌷 DASHBOARD BLUROSE
+===================================================== */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 230px;
+  height: 100%;
+  background: linear-gradient(180deg, #a6d8ff, #f9c8d0);
+  padding: 1.5rem;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.1);
+}
+
+.sidebar .logo img {
+  width: 70px;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.sidebar a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  margin: 0.3rem 0;
+  transition: 0.3s;
+}
+
+.sidebar a:hover, .sidebar a.active {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateX(5px);
+}
+
+.content {
+  margin-left: 250px;
+  padding: 2rem;
+  background: #f7faff;
+  min-height: 100vh;
+}
+
+header h1 {
+  color: #444;
+}
+
+.cards {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.card p {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.card.pink { border-top: 6px solid #f9a8c0; }
+.card.blue { border-top: 6px solid #a6d8ff; }
+.card.purple { border-top: 6px solid #c8b6ff; }
+
+.grafico {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* =====================================================
+   🌸 DETALLES FINALES
+===================================================== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+
+/* 🔔 Notificaciones */
+.alerta {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  z-index: 9999;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: translateY(-15px);
+  animation: slideFade 2.5s ease forwards;
+}
+
+.alerta.exito {
+  background: linear-gradient(135deg, #6ee7b7, #3b82f6);
+}
+
+.alerta.error {
+  background: linear-gradient(135deg, #f87171, #ef4444);
+}
+
+@keyframes slideFade {
+  0% { opacity: 0; transform: translateY(-15px); }
+  10%, 90% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-15px); }
+}
+
+/* 💄 Botones CRUD */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.edit {
+  background-color: #60a5fa;
+  color: white;
+}
+
+button.delete {
+  background-color: #f87171;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.btn-volver {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: linear-gradient(135deg, #ff9ff3, #74b9ff);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 999;
+  font-family: "Poppins", sans-serif;
+}
+
+.btn-volver:hover {
+  background: linear-gradient(135deg, #74b9ff, #ff9ff3);
+  transform: scale(1.07);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Citas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<!-- citas.html -->
+<body class="page-citas">
+  <header>
+    <h1>Gestor de Citas — Citas</h1>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <h2>Agregar / Editar Cita</h2>
+      <form id="formCita">
+        <select id="cliente" required></select>
+        <select id="servicio" required></select>
+        <input type="date" id="fecha" required />
+        <input type="time" id="hora" required />
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <section class="tabla">
+      <h2>Lista de Citas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Cliente</th>
+            <th>Servicio</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaCitas"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- 🔙 Botón volver al dashboard -->
+<a href="dashboard.html" class="btn-volver">← Volver al Dashboard</a>
+
+  <script src="citas.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linaris Planner — Panel</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="page-dashboard">
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="https://img.freepik.com/vector-gratis/acuarela-luna-estrellas-dibujo-ilustracion_23-2150521089.jpg?semt=ais_hybrid&w=740&q=80" alt="Logo" />
+      <h2>✨ NILARIS ✨</h2>
+    </div>
+    <nav>
+      <a href="dashboard.html" class="active">🏠 Inicio</a>
+      <a href="clientes.html">👥 Clientes</a>
+      <a href="servicios.html">🛠️ Servicios</a>
+      <a href="citas.html">📅 Citas</a>
+      <a href="login.html" id="logout">🚪 Salir</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <header>
+      <h1>Bienvenido, <span id="nombreUsuario">Administrador</span> 🌸</h1>
+      <p id="fechaActual"></p>
+    </header>
+
+    <section class="cards">
+      <div class="card pink">
+        <h3>Total Clientes</h3>
+        <p id="totalClientes">0</p>
+      </div>
+      <div class="card blue">
+        <h3>Servicios Activos</h3>
+        <p id="totalServicios">0</p>
+      </div>
+      <div class="card purple">
+        <h3>Citas Este Mes</h3>
+        <p id="totalCitas">0</p>
+      </div>
+    </section>
+
+    <section class="grafico">
+      <h2>Estadísticas Mensuales</h2>
+      <canvas id="graficoCitas"></canvas>
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

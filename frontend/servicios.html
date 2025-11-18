@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Servicios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<!-- servicios.html -->
+<body class="page-servicios">
+  <header>
+    <h1>Gestor de Citas — Servicios</h1>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <h2>Agregar / Editar Servicio</h2>
+      <form id="formServicio">
+        <input type="hidden" id="idServicio" />
+        <input type="text" id="nombre" placeholder="Nombre del servicio" required />
+        <input type="number" step="0.01" id="precio" placeholder="Precio ($)" required />
+        <input type="number" id="duracion" placeholder="Duración (min)" required />
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <section class="tabla">
+      <h2>Lista de Servicios</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Duración</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaServicios"></tbody>
+      </table>
+    </section>
+  </main>
+  
+<!-- 🔙 Botón volver al dashboard -->
+<a href="dashboard.html" class="btn-volver">← Volver al Dashboard</a>
+
+  <script src="servicios.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Clientes</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<!-- clientes.html -->
+<body class="page-clientes">
+  <header>
+    <h1>Gestor de Citas — Clientes</h1>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <h2>Agregar / Editar Cliente</h2>
+      <form id="formCliente">
+        <input type="hidden" id="idCliente" />
+        <input type="text" id="nombre" placeholder="Nombre" required />
+        <input type="text" id="telefono" placeholder="Teléfono" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <section class="tabla">
+      <h2>Lista de Clientes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Email</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaClientes">
+          <!-- Aquí se insertan los clientes -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- 🔙 Botón volver al dashboard -->
+<a href="dashboard.html" class="btn-volver">← Volver al Dashboard</a>
+
+
+  <script src="clientes.js"></script>
+</body>
+</html>
